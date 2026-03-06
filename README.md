@@ -20,17 +20,17 @@ Redux • REST APIs • Firebase
 
 ### Netflix Clone
 React • Tailwind • Firebase  
-🔗 Live Demo  
-🔗 Repository  
+🔗 [Live Demo  ](https://netflix-react-tw-1ccad.web.app/)
+🔗 [Repository  ](https://github.com/Alinofal1/netflix-clone)
 
 ### Streamerzz
 React • Tailwind • Framer Motion  
-🔗 Live Demo  
-🔗 Repository  
+🔗 [Live Demo  ](https://streamerzz-an.netlify.app/)
+🔗 [Repository](https://github.com/Alinofal1/Streamerzz)  
 
 ### Product Management System
 JavaScript • Bootstrap  
-🔗 Repository  
+🔗 [Repository  ](https://github.com/Alinofal1/Crud)
 
 ---
 
