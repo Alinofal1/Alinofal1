@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Ali Nofal 👋
 
-<!--
-**Alinofal1/Alinofal1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer specializing in React.js and Next.js.
 
-Here are some ideas to get you started:
+I build responsive web applications and interactive user interfaces using modern frontend technologies.  
+Passionate about creating clean UI, performant web experiences, and continuously improving my engineering skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tech Stack
+
+React.js • Next.js • TypeScript  
+JavaScript • HTML • CSS  
+Tailwind CSS • Framer Motion  
+Redux • REST APIs • Firebase  
+
+---
+
+## ⭐ Featured Projects
+
+### Netflix Clone
+React • Tailwind • Firebase  
+🔗 Live Demo  
+🔗 Repository  
+
+### Streamerzz
+React • Tailwind • Framer Motion  
+🔗 Live Demo  
+🔗 Repository  
+
+### Product Management System
+JavaScript • Bootstrap  
+🔗 Repository  
+
+---
+
+## 📫 Contact
+
+🌐 [Portfolio  ](https://alinofal-portfolio.netlify.app/)
+💼 [LinkedIn](https://www.linkedin.com/in/ali-nofal-a894b33b2/)  
+📧 alinofal405@gmail.com
